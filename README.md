@@ -9,9 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://prasanthkumar-portfolio.netlify.app/"><img src="https://img.shields.io/badge/🏁_Live_Portfolio-Play_"The_Career_Race"-39d0d8?style=for-the-badge&logoColor=white" alt="Live Portfolio"/></a>
   <a href="mailto:chilakaprasanthkumar6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/prasanth-kumar-945584284"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
+
+<p align="center"><i>🏎️ My portfolio is an interactive 3D racing game — <a href="https://prasanthkumar-portfolio.netlify.app/">race my career at prasanthkumar-portfolio.netlify.app</a></i></p>
 
 ---
 
